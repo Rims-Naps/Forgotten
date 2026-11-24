@@ -5,7 +5,7 @@ Forgotten contains a Java game server, a standalone client, a RuneLite client, a
 ## Windows local development
 
 1. Install Maven and configure Zulu JDK 8 and 11 in Maven's `toolchains.xml`. The server and standalone client build with JDK 8. RuneLite builds and runs with JDK 11. The Windows launchers use the Zulu installation paths shown in the scripts.
-2. Obtain `cache-v1.1.zip` from the maintainer's Dropbox share. Keep it zipped and place it in XAMPP's `htdocs` directory, typically `C:\xampp\htdocs`.
+2. Download [cache-v1.1.zip from Dropbox](https://www.dropbox.com/scl/fi/i06z5f8q84jtq5lbieubd/cache-v1.1.zip?rlkey=rpgywss7jao217uxpkh0jiock&st=sc4oo8vp&dl=0). Keep it zipped and place it in XAMPP's `htdocs` directory, typically `C:\xampp\htdocs`.
 3. Start Apache in XAMPP. Verify that `http://localhost/cache-v1.1.zip` serves the archive before launching the client.
 4. Run `build.bat` from the repository root to build and copy the three application JARs.
 5. Run `startup.bat`. The game server listens on port 43594 and the launcher then opens RuneLite. Players automatically join Help on login.
