@@ -1,0 +1,817 @@
+{
+  "npcId": 480,
+  "face": "SOUTH",
+  "position": {
+    "x": 2030,
+    "y": 4777,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 480,
+  "face": "SOUTH",
+  "position": {
+    "x": 2034,
+    "y": 4776,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 480,
+  "face": "SOUTH",
+  "position": {
+    "x": 2032,
+    "y": 4775,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 480,
+  "face": "SOUTH",
+  "position": {
+    "x": 2036,
+    "y": 4774,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 480,
+  "face": "SOUTH",
+  "position": {
+    "x": 2034,
+    "y": 4772,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 480,
+  "face": "SOUTH",
+  "position": {
+    "x": 2031,
+    "y": 4772,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 480,
+  "face": "SOUTH",
+  "position": {
+    "x": 2033,
+    "y": 4769,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 480,
+  "face": "SOUTH",
+  "position": {
+    "x": 2037,
+    "y": 4769,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 480,
+  "face": "SOUTH",
+  "position": {
+    "x": 2036,
+    "y": 4767,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 480,
+  "face": "SOUTH",
+  "position": {
+    "x": 2038,
+    "y": 4766,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 480,
+  "face": "SOUTH",
+  "position": {
+    "x": 2035,
+    "y": 4765,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 480,
+  "face": "SOUTH",
+  "position": {
+    "x": 2038,
+    "y": 4763,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 480,
+  "face": "SOUTH",
+  "position": {
+    "x": 2035,
+    "y": 4762,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 480,
+  "face": "SOUTH",
+  "position": {
+    "x": 2036,
+    "y": 4760,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 480,
+  "face": "SOUTH",
+  "position": {
+    "x": 2033,
+    "y": 4760,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 480,
+  "face": "SOUTH",
+  "position": {
+    "x": 2033,
+    "y": 4764,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 480,
+  "face": "SOUTH",
+  "position": {
+    "x": 2031,
+    "y": 4761,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 480,
+  "face": "SOUTH",
+  "position": {
+    "x": 2031,
+    "y": 4764,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 480,
+  "face": "SOUTH",
+  "position": {
+    "x": 2030,
+    "y": 4767,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 480,
+  "face": "SOUTH",
+  "position": {
+    "x": 2029,
+    "y": 4770,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 480,
+  "face": "SOUTH",
+  "position": {
+    "x": 2028,
+    "y": 4773,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 480,
+  "face": "SOUTH",
+  "position": {
+    "x": 2027,
+    "y": 4775,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 481,
+  "face": "SOUTH",
+  "position": {
+    "x": 1998,
+    "y": 4786,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 481,
+  "face": "SOUTH",
+  "position": {
+    "x": 1996,
+    "y": 4785,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 481,
+  "face": "SOUTH",
+  "position": {
+    "x": 1999,
+    "y": 4783,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 481,
+  "face": "SOUTH",
+  "position": {
+    "x": 1996,
+    "y": 4781,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 481,
+  "face": "SOUTH",
+  "position": {
+    "x": 1999,
+    "y": 4780,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 481,
+  "face": "SOUTH",
+  "position": {
+    "x": 2002,
+    "y": 4783,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 481,
+  "face": "SOUTH",
+  "position": {
+    "x": 2002,
+    "y": 4787,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 481,
+  "face": "SOUTH",
+  "position": {
+    "x": 2005,
+    "y": 4786,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 481,
+  "face": "SOUTH",
+  "position": {
+    "x": 2007,
+    "y": 4789,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 481,
+  "face": "SOUTH",
+  "position": {
+    "x": 2010,
+    "y": 4787,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 481,
+  "face": "SOUTH",
+  "position": {
+    "x": 2009,
+    "y": 4785,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 481,
+  "face": "SOUTH",
+  "position": {
+    "x": 2012,
+    "y": 4784,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 481,
+  "face": "SOUTH",
+  "position": {
+    "x": 2010,
+    "y": 4782,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 481,
+  "face": "SOUTH",
+  "position": {
+    "x": 2008,
+    "y": 4784,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 481,
+  "face": "SOUTH",
+  "position": {
+    "x": 2005,
+    "y": 4782,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 481,
+  "face": "SOUTH",
+  "position": {
+    "x": 2008,
+    "y": 4781,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 481,
+  "face": "SOUTH",
+  "position": {
+    "x": 2006,
+    "y": 4780,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 481,
+  "face": "SOUTH",
+  "position": {
+    "x": 2003,
+    "y": 4780,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 481,
+  "face": "SOUTH",
+  "position": {
+    "x": 1994,
+    "y": 4781,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 481,
+  "face": "SOUTH",
+  "position": {
+    "x": 1994,
+    "y": 4785,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 481,
+  "face": "SOUTH",
+  "position": {
+    "x": 2005,
+    "y": 4789,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 1993,
+    "y": 4756,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 1997,
+    "y": 4755,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 2000,
+    "y": 4754,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 1995,
+    "y": 4754,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 1998,
+    "y": 4752,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 1994,
+    "y": 4751,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 1992,
+    "y": 4749,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 1996,
+    "y": 4749,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 2000,
+    "y": 4750,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 2004,
+    "y": 4751,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 2003,
+    "y": 4748,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 2000,
+    "y": 4747,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 1997,
+    "y": 4746,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 1994,
+    "y": 4746,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 1997,
+    "y": 4744,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 2001,
+    "y": 4745,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 2007,
+    "y": 4746,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 2006,
+    "y": 4743,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 2010,
+    "y": 4745,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 2008,
+    "y": 4750,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 2005,
+    "y": 4746,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 2004,
+    "y": 4742,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 2030,
+    "y": 4769,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 2027,
+    "y": 4767,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},{
+  "npcId": 483,
+  "face": "SOUTH",
+  "position": {
+    "x": 2027,
+    "y": 4767,
+    "z": 0
+  },
+  "coordinator": {
+    "coordinate": true,
+    "radius": 2
+  }
+},

@@ -1,0 +1,57 @@
+# Build output
+target/
+build/
+.gradle/
+*.class
+
+# Generated application artifacts (vendored jars under libs/ are intentionally retained)
+/azura-client/*.jar
+/azura-runelite/*.jar
+/azura-server/*.jar
+**/obfuscator/obfuscation-log.xml
+
+# Dependencies and runtime output
+node_modules/
+logs/
+*.log
+*.pid
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# IDE and OS metadata
+.idea/
+.settings/
+.vscode/
+.project
+.classpath
+*.iml
+*.iws
+*.ipr
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Archives and original reference material
+original-project-reference-resources/
+Tempest-RuneSuite.com/
+*.rar
+*.zip
+*.ps1
+
+# Mutable server data
+/azura-server/data/saves/backups/
+/azura-server/data/saves/characters/
+/azura-server/data/saves/logs/
+/azura-server/data/saves/worldlogs/
+
+# Java package files
+*.war
+*.ear
+
+# BlueJ / J2ME
+*.ctxt
+.mtj.tmp/

@@ -1,0 +1,6 @@
+/data/saves/*
+!/data/saves/clans/
+/data/saves/clans/*
+!/data/saves/clans/Help.json
+/data/offline_storage/
+/data/refer/

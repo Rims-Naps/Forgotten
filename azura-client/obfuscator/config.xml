@@ -1,0 +1,58 @@
+<config>
+	<jars>
+		<jar in="target/azura-client-1.0.jar" out="azura-client-1.0-obfuscated.jar"/>
+	</jars>
+	<classpath>
+		<jar name="${System.getenv(JAVA_HOME)}\jre\lib\ext\jfxrt.jar"/>
+	</classpath>
+	<ignore-classes>
+    <class template="class javax.*"/>
+    <class template="class com.fasterxml.*"/>
+    <class template="class com.thoughtworks.*"/>
+    <class template="class com.google.*"/>
+    <class template="class com.sun.*"/>
+    <class template="class junit.*"/>
+    <class template="class org.junit.*"/>
+    <class template="class club.minnced.*"/>
+	</ignore-classes>
+	<keep-names>
+		<class template="class org.pushingpixels.*">
+			<field template="*"/>
+			<method template="*(**)"/>
+		</class>
+    <class template="class org.apache.*"/>
+    <class template="class org.hamcrest.*"/>
+    <class template="class org.json.*"/>
+		<class template="class org.necrotic.client.ui.*"/>
+    <class template="class org.necrotic.client.ServerItemDefinition">
+			<field template="*"/>
+			<method template="*(**)"/>
+		</class>
+	</keep-names>
+	<property name="log-file" value="obfuscation-log.xml"/>
+	<property name="string-encryption" value="enable"/>
+	<property name="string-encryption-type" value="strong"/>
+	<property name="control-flow-obfuscation" value="enable"/>
+	<property name="extensive-flow-obfuscation" value="normal"/>
+	<property name="default-package" value=""/>
+	<property name="force-default-package" value="enable"/>
+	<property name="classes-naming" value="compact"/>
+	<property name="classes-naming" value="keep-$-sign"/>
+	<property name="fields-naming" value="keywords"/>
+	<property name="methods-naming" value="keywords"/>
+	<property name="local-variables-naming" value="single-name"/>
+	<property name="generics" value="remove"/>
+	<property name="update-resource-contents" value="enable"/>
+	<property name="update-resource-names" value="enable"/>
+	<property name="line-numbers" value="obfuscate"/>
+	<property name="inner-classes" value="keep" apply2class="class org.pushingpixels.*"/>
+	<property name="inner-classes" value="keep" apply2class="class org.apache.*"/>
+	<property name="inner-classes" value="keep" apply2class="class org.hamcrest.*"/>
+	<property name="inner-classes" value="keep" apply2class="class org.json.*"/>
+	<property name="inner-classes" value="remove"/>
+	<property name="member-reorder" value="random"/>
+	<property name="synthetize-methods" value="all"/>
+	<property name="synthetize-fields" value="all"/>
+	<property name="finalize" value="enable"/>
+	<property name="remove-toString" value="disable"/>
+</config>
