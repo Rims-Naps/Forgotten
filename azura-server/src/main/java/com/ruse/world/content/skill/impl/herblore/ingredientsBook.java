@@ -34,7 +34,7 @@ public class ingredientsBook {
 	}
 
 	private static final String[][] pages = {
-			{ "@yel@Welcome to Rune-Escape aaaaaaaaaaaaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaaaaaaaa ", "aaaaaaaaaaaaaaaaaaaaa", "aaaaaaaaaaaa", "aaaaaaaaaaaaa",
+			{ "@yel@Welcome to Refer-ps aaaaaaaaaaaaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaaaaaaaaaaaaaaa", "aaaaaaaaaaaaaaaaaaaaa ", "aaaaaaaaaaaaaaaaaaaaa", "aaaaaaaaaaaa", "aaaaaaaaaaaaa",
 					" ",
 
 					"Lvl 12: Strength Potion", "Limpwurt root", "Tarrorim", "", },

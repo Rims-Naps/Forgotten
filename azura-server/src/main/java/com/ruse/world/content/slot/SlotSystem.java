@@ -37,7 +37,7 @@ public class SlotSystem {
             resetStrings();
             p.getPA().sendSlotSpin(0);
         }
-        p.getPA().sendString(43302, "@yel@Rune-Escape's Slots!");
+        p.getPA().sendString(43302, "@yel@Refer-ps's Slots!");
         p.getPA().sendItemOnInterface(43322, 995, 15000);
         p.getPA().sendItemOnInterface(43324, 23058, 1);
         p.getPA().sendItemOnInterface(43326, 6833, 3);
@@ -88,7 +88,7 @@ public class SlotSystem {
 
             } else {
                 p.getInventory().add(23173, 5);
-                World.sendMessage("@mag@<shad=0>[SLOTS] @red@" + p.getUsername() + " @mag@Just won 5 Rune-Escape Chests from Slots!");
+                World.sendMessage("@mag@<shad=0>[SLOTS] @red@" + p.getUsername() + " @mag@Just won 5 Refer-ps Chests from Slots!");
             }
         } else if (vRare) {
             if (Misc.random(10) == 0) {

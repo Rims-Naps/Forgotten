@@ -47,13 +47,13 @@ public class RiftEvent {
             /** spawn portal and initial Boss Npc **/
 
             if (spawnedCount == 0) {
-                String message = "A Void Rift has been opened near Rune-Escape Castle! ::rift";
+                String message = "A Void Rift has been opened near Refer-ps Castle! ::rift";
                 NPC portal = new NPC(1745, PORTAL_SPOT);
                 eventstarted = true;
                 World.register(portal);
-                World.sendMessage("<@bla@<shad=9B0CFF> A Void Rift has been opened near Rune-Escape Castle! ::rift");
-                World.sendMessage("NewAlert##ALERT##" + "A Void Rift has been opened near Rune-Escape Castle!");
-                DiscordManager.sendMessage("A Void Rift has been opened near Rune-Escape Castle! ::rift <@&1475675670196654080>", Channels.ACTIVE_EVENTS);
+                World.sendMessage("<@bla@<shad=9B0CFF> A Void Rift has been opened near Refer-ps Castle! ::rift");
+                World.sendMessage("NewAlert##ALERT##" + "A Void Rift has been opened near Refer-ps Castle!");
+                DiscordManager.sendMessage("A Void Rift has been opened near Refer-ps Castle! ::rift <@&1475675670196654080>", Channels.ACTIVE_EVENTS);
 
                 portal.performGraphic(new Graphic(190));
                 portal.setPositionToFace(new Position(1504, 4959));

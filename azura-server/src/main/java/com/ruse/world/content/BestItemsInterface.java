@@ -450,7 +450,7 @@ public class BestItemsInterface {
             add(17714);//Lucien Axe
             add(22081);//Wooden chainsaw
             add(13925);//Gilded longsword
-            add(14056);//Alex Rune-Escape bow
+            add(14056);//Alex Refer-ps bow
 
 
             add(16045);//Frozen rapier

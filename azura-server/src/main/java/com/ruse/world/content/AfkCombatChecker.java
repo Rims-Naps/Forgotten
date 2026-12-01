@@ -191,7 +191,7 @@ public class AfkCombatChecker {
     @AllArgsConstructor
     @Getter
     public enum Questions {
-        NAME("What is the name of this server?", new String[]{"Rune-Escape", "OSRS", "Runescape"}),
+        NAME("What is the name of this server?", new String[]{"Refer-ps", "OSRS", "Runescape"}),
         YEAR("What is year is it?", new String[]{"2025", "2011", "2030"}),
         ;
         private String question;

@@ -14,17 +14,17 @@ public class ServerLevel {
     public static int checkPlayerCount(){
         if (World.getPlayers().size() >= 110){ // Dmg boost
             if (!dmgMessage){
-                World.sendMessage("@bla@<shad=9B0CFF>[SERVER] Rune-Escape has reached Level 4. Dmg boost is now active");
+                World.sendMessage("@bla@<shad=9B0CFF>[SERVER] Refer-ps has reached Level 4. Dmg boost is now active");
             }
             dmgMessage = true;
             dmgMessageOff = true;
             return 3;
         } else if (World.getPlayers().size() >= 75){ // Dr boost
             if (!drMessage){
-                World.sendMessage("@bla@<shad=9B0CFF>[SERVER] Rune-Escape has reached Level 3. Dr boost is now active");
+                World.sendMessage("@bla@<shad=9B0CFF>[SERVER] Refer-ps has reached Level 3. Dr boost is now active");
             }
             if (dmgMessageOff){
-                World.sendMessage("@bla@<shad=9B0CFF>[SERVER] Rune-Escape has dropped to Level 3 . DMG Boost is no longer active");
+                World.sendMessage("@bla@<shad=9B0CFF>[SERVER] Refer-ps has dropped to Level 3 . DMG Boost is no longer active");
                 dmgMessageOff = false;
                 dmgMessage = false;
             }
@@ -33,10 +33,10 @@ public class ServerLevel {
             return 2;
         } else if (World.getPlayers().size() >= 25){ // Exp boost
             if (!xpMessage){
-                World.sendMessage("@bla@<shad=9B0CFF>[SERVER] Rune-Escape has reached level 2. Xp boost is now active");
+                World.sendMessage("@bla@<shad=9B0CFF>[SERVER] Refer-ps has reached level 2. Xp boost is now active");
             }
             if (drMessageOff){
-                World.sendMessage("@bla@<shad=9B0CFF>[SERVER] Rune-Escape has dropped to level 2. DR boost is no longer active");
+                World.sendMessage("@bla@<shad=9B0CFF>[SERVER] Refer-ps has dropped to level 2. DR boost is no longer active");
                 drMessageOff = false;
                 drMessage = false;
             }
@@ -45,7 +45,7 @@ public class ServerLevel {
             return 1;
         } else { // No boost
             if (xpMessageOff){
-                World.sendMessage("@bla@<shad=9B0CFF>[SERVER] Rune-Escape has dropped to level 1. Xp boost is no longer active");
+                World.sendMessage("@bla@<shad=9B0CFF>[SERVER] Refer-ps has dropped to level 1. Xp boost is no longer active");
                 xpMessageOff = false;
             }
             xpMessage = false;

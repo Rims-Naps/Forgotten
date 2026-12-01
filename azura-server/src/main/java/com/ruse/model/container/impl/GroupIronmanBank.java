@@ -525,7 +525,7 @@ public class GroupIronmanBank extends ItemContainer {
             player.getGroupBankSearchingAttribtues().setSearchedBank(null).setSearchingBank(false).setSearchSyntax(null);
             player.setCurrentGroupBankTab(0).setNoteWithdrawal(false);
             player.getPacketSender().sendString(27002, Integer.toString(0)).sendString(27000, "1").sendConfig(117, 0)
-                .sendString(5383, "  The Bank of Rune-Escape");
+                .sendString(5383, "  The Bank of Refer-ps");
             if (openBank)
                 player.getIronmanGroup().getBank(0).open(player, false);
             player.setInputHandling(null);

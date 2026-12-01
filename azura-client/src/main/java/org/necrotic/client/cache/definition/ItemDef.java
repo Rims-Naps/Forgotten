@@ -4487,7 +4487,7 @@ public final class ItemDef {
 				itemDef.stackable = false;
 				break;
 			case 15790:
-				itemDef.name = "<col=AF70C3>Mythic Rune-Escape Santa";
+				itemDef.name = "<col=AF70C3>Mythic Refer-ps Santa";
 				itemDef.actions = new String[]{null, "Equip", null, null, "Drop"};
 				itemDef.modelID = 130872;
 				itemDef.maleEquip1 = 130872;

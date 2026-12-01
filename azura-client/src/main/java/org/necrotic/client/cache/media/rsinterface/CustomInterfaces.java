@@ -81,7 +81,7 @@ public class CustomInterfaces extends RSInterface {
 	private static void examiner() {
 		RSInterface main = addInterface(39800);
 		addSpriteLoader(39801, 5765);
-		addText(39802, "@mag@Rune-Escape God Abilities", 0xff8624, false, true, 52, tda, 2);
+		addText(39802, "@mag@Refer-ps God Abilities", 0xff8624, false, true, 52, tda, 2);
 
 		addText(39803, "@mag@Poseidon Ability", 0xff8624, false, true, 52, tda, 2);
 
@@ -311,7 +311,7 @@ public class CustomInterfaces extends RSInterface {
 		addHoverButtonWSpriteLoader(48408, 3559, 100, 20, "Next", 0, 48409, 1);
 		addHoveredImageWSpriteLoader(48409, 3558, 100, 20, 48410);
 
-		addText(48414, "Welcome to Rune-Escape", tda, 2, 0xAF70C3, true, true);
+		addText(48414, "Welcome to Refer-ps", tda, 2, 0xAF70C3, true, true);
 
 		addText(48415, "@or2@Normal", tda, 1, 0xffffff, true, true);
 
@@ -721,7 +721,7 @@ public class CustomInterfaces extends RSInterface {
 		int id = 58001;
 		id++;
 
-		addText(id, "@whi@Rune-Escape Raids Party: 0", fonts, 2, 16750623, true, true);
+		addText(id, "@whi@Refer-ps Raids Party: 0", fonts, 2, 16750623, true, true);
 		tab.child(c++, id++, 95 + x, 10 + y);
 		tab.child(c++, 58015, 0 + x, 35 + y);
 
@@ -1063,7 +1063,7 @@ public static void panelInterface() {
 		tab.child(c++, id++, 465 + x, 3 + y);
 		id++;
 
-		addText(id, "Rune-Escape Rewards", tda, 2, 0xFF981F, true, true);
+		addText(id, "Refer-ps Rewards", tda, 2, 0xFF981F, true, true);
 		tab.child(c++, id++, 247 + x, 4 + y);
 
 		addText(id, "Possible Loot", tda, 2, 0xFF981F, true, true);
@@ -1769,7 +1769,7 @@ public static void panelInterface() {
 	private static void playerPanel() {
 		RSInterface tab = addTabInterface(639);
 		RSInterface scroll = addTabInterface(15016);
-		addText(39155, "Rune-Escape", tda, 0, ColorConstants.AQUA, false, true);
+		addText(39155, "Refer-ps", tda, 0, ColorConstants.AQUA, false, true);
 		addSpriteLoader(39156, 650);
 		addSpriteLoader(39157, 651);
 		addSpriteLoader(39158, 650);
@@ -2603,7 +2603,7 @@ int x = 10;
 		}
 		x = 40;
 
-		addText(id, "Rune-Escape Leaderboard", tda, 2, 0xFCFCFC, true, true);
+		addText(id, "Refer-ps Leaderboard", tda, 2, 0xFCFCFC, true, true);
 		tab.child(c++, id++, 287 + x, 23 + y);
 
 		addText(id, "Categories", tda, 2, 0xFCFCFC, true, true);
@@ -4229,7 +4229,7 @@ int x = 10;
 		RSInterface main = addInterface(43300);
 		addSpriteLoader(43301, 4922);
 
-		addText(43302, "Rune-Escape Slots!", tda, 2, 0xff8624, true, true);
+		addText(43302, "Refer-ps Slots!", tda, 2, 0xff8624, true, true);
 		addText(43303, "Loot Table: ", tda, 0, 0xffffff, true, true);
 		addText(43304, "None", tda, 1, 0xffffff, true, true);
 		addText(43305, "Possible Loot", tda, 0, 0xffffff, true, true);
@@ -4344,7 +4344,7 @@ int x = 10;
         addHoverButtonWSpriteLoader(51452, 1016, 16, 16, "Close Window", 0, 51453, 3);
         addHoveredImageWSpriteLoader(51453, 1017, 16, 16, 51454);
 		addSpriteLoader(6543, MAIN_SPRITE_ID);
-		addText(6544, "Rune-Escape", 0xAF70C3, true, true, 52, tda, 2);
+		addText(6544, "Refer-ps", 0xAF70C3, true, true, 52, tda, 2);
 
 		addText(6545, "Page 1", 0xAF70C3, true, true, 52, tda, 0);
 		addText(6546, "Teleports", 0xAF70C3, true, true, 52, tda, 0);
@@ -4922,7 +4922,7 @@ int x = 10;
 		RSInterface main = addInterface(32750);
 		addPercentageBar(32751, 300, 100, 0x000001, 0xAF70C3, 10, false);
 		addText(32752, "@whi@Explanation of tutorial step here...", 0xF3F2F3, true, true, 52, tda, 0);
-		addText(32753, "@whi@Welcome to Rune-Escape!", 0xF3F2F3, true, true, 52, tda, 0);
+		addText(32753, "@whi@Welcome to Refer-ps!", 0xF3F2F3, true, true, 52, tda, 0);
 
 		main.totalChildren(3);
 		main.child(0, 32751, 100, 290);

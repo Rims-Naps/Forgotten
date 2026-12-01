@@ -35,7 +35,7 @@ public class UsefulTips {
 
     public static String Reminders(Position pos) {
         if (pos.equals(new Position(1, 1, 0))) {
-            return "@red@<shad=0>[INFO]@blu@<shad=0> Thanks for Playing Rune-Escape!";
+            return "@red@<shad=0>[INFO]@blu@<shad=0> Thanks for Playing Refer-ps!";
         }
         if (pos.equals(new Position(1, 2, 0))) {
             return "@red@<shad=0>[INFO]@blu@<shad=0> Remember to ::vote every 12 hours!";
@@ -44,7 +44,7 @@ public class UsefulTips {
             return "@red@<shad=0>[INFO]@blu@<shad=0> Apprentice weapons can be transformed by operating it while equipped.";
         }
         if (pos.equals(new Position(1, 4, 0))) {
-            return "@red@<shad=0>[INFO]@blu@<shad=0> Almost every monster on Rune-Escape can drop Runes.";
+            return "@red@<shad=0>[INFO]@blu@<shad=0> Almost every monster on Refer-ps can drop Runes.";
         }
         if (pos.equals(new Position(1, 5, 0))) {
             return "@red@<shad=0>[INFO]@blu@<shad=0> You can combine Salts with an Elemental vial to forge powerful potions.";
@@ -59,7 +59,7 @@ public class UsefulTips {
             return "@red@<shad=0>[INFO]@blu@<shad=0> You can toggle Drop messages/Timers/Outlines and more on the Settings tab.";
         }
         if (pos.equals(new Position(1, 9, 0))) {
-            return "@red@<shad=0>[INFO]@blu@<shad=0> Want to support Rune-Escape? Checkout #donation-deals!";
+            return "@red@<shad=0>[INFO]@blu@<shad=0> Want to support Refer-ps? Checkout #donation-deals!";
         }
         if (pos.equals(new Position(1, 10, 0))) {
             return "@red@<shad=0>[INFO]@blu@<shad=0> Vote now for a 1/15 chance to receive a vote crate!";

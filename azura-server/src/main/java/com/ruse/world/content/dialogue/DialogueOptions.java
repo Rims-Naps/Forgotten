@@ -1674,9 +1674,9 @@ public class DialogueOptions {
                         return;
                     }
                     player.getPacketSender().sendInterface(4909);
-                    player.getPacketSender().sendString(4913, " You completed The Rune-Escape Tutorial!");
+                    player.getPacketSender().sendString(4913, " You completed The Refer-ps Tutorial!");
                     player.getPacketSender().sendString(4911, "           You are awarded:");
-                    player.getPacketSender().sendString(4914, "       Access to Rune-Escape Mainland");
+                    player.getPacketSender().sendString(4914, "       Access to Refer-ps Mainland");
                     player.getPacketSender().sendString(4915, "    ");
                     player.getPacketSender().sendString(4918, "      ");
                     player.getPacketSender().sendString(4916, "");
@@ -1697,7 +1697,7 @@ public class DialogueOptions {
                     player.setCompletedtutorial(true);
                     player.setVgTutStage(10);
                     TeleportHandler.teleportPlayer(player, new Position(3168 +- Misc.random(1,2), 3544 +- Misc.random(1,2)), TeleportType.ANCIENT);
-                    player.sendMessage("You travel to the Rune-Escape Mainland.");
+                    player.sendMessage("You travel to the Refer-ps Mainland.");
                     player.getPacketSender().sendWalkableInterface(32750, false);
 
                     break;

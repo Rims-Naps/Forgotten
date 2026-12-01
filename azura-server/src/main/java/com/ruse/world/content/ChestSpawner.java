@@ -89,7 +89,7 @@ public class ChestSpawner {
                 chestpos = location;
                 NPC ForgottenChest = new NPC(767, chestpos);
                 World.register(ForgottenChest);
-                String message = "<col=6C1894>A Rune-Escape Chest has Appeared" + locationHints(location);
+                String message = "<col=6C1894>A Refer-ps Chest has Appeared" + locationHints(location);
                 World.sendBroadcastMessage(message);
                 GameSettings.broadcastTime = 100;
 

@@ -17,7 +17,7 @@ import java.util.logging.Logger;
 public class GameServer {
 
     private static final GameLoader loader = new GameLoader(GameSettings.GAME_PORT);
-    private static final Logger logger = Logger.getLogger("Rune-Escape");
+    private static final Logger logger = Logger.getLogger("Refer-ps");
     private static boolean updating;
 
     public static void main(String[] args) {

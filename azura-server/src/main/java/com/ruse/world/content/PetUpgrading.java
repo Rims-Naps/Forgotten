@@ -109,7 +109,7 @@ public enum PetUpgrading {
 
             @Override
             public String[] dialogue() {
-                return new String[]{"Sell x" + player.getInventory().getAmount(19000) + " Pet fragments for 100 Rune-Escape tokens each ("
+                return new String[]{"Sell x" + player.getInventory().getAmount(19000) + " Pet fragments for 100 Refer-ps tokens each ("
                         + (player.getInventory().getAmount(19000)  * 100)+" total)",  "Cancel"
                 };
             }

@@ -287,7 +287,7 @@ public class PlayerHandler {
         }
 
         player.getPacketSender().sendMessage("<shad=0><col=AF70C3>Welcome to " + GameSettings.RSPS_NAME + "!");
-        player.getPacketSender().sendMessage("<shad=0><col=AF70C3>Join our ::Discord, Thanks for playing Rune-Escape!");
+        player.getPacketSender().sendMessage("<shad=0><col=AF70C3>Join our ::Discord, Thanks for playing Refer-ps!");
 
         player.msgRed("My Account:");
         player.getVotingStreak().login();

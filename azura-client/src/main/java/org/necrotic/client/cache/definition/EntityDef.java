@@ -1823,13 +1823,13 @@ public final class EntityDef {
 					definition.actions = new String[]{"Talk-to", null, null, null, null};
 					break;
 				case 4885://TUTORIAL VILLAGER
-					definition.name = "@red@Rune-Escape Villager";
+					definition.name = "@red@Refer-ps Villager";
 					definition.drawYellowDotOnMap = true;
 					definition.actions = new String[]{"Talk-to", null, null, null, null};
 					definition.standAnimation = 2105;
 					break;
 				case 4886: //TUTORIAL VILLAGER AFTER DEFEATING BEAST
-					definition.name = "@gre@Rune-Escape Villager";
+					definition.name = "@gre@Refer-ps Villager";
 					definition.npcModels = new int[]{12140, 390, 11360, 11775, 10706, 13347, 8934};
 					definition.actions = new String[]{"Talk-to", null, null, null, null};
 					definition.standAnimation = 808;
@@ -1858,7 +1858,7 @@ public final class EntityDef {
 					definition.actions = new String[]{"Talk-to", null, null, null, null};
 					break;
 				case 2899:
-					definition.name = "Father Rune-Escape";
+					definition.name = "Father Refer-ps";
 					definition.standAnimation = 808;
 					break;
 				case 1716:

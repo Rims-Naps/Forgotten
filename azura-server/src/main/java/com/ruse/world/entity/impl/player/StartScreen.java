@@ -59,8 +59,8 @@ public class StartScreen {
             player.setPlayerLocked(false);
             player.getAppearance().setCanChangeAppearance(true);
             player.setNewPlayer(false);
-            World.sendMessage("<img=4><shad=1><col=0><shad=6C1894>[Welcome] " + player.getUsername() + " logged into @red@Rune-Escape<col=500D17> for the first time!");
-            World.sendMessage("<img=4><col=0><shad=6C1894>Everyone Welcome " + player.getUsername() + " to Rune-Escape!");
+            World.sendMessage("<img=4><shad=1><col=0><shad=6C1894>[Welcome] " + player.getUsername() + " logged into @red@Refer-ps<col=500D17> for the first time!");
+            World.sendMessage("<img=4><col=0><shad=6C1894>Everyone Welcome " + player.getUsername() + " to Refer-ps!");
             player.getPacketSender().sendRights();
 
             if (player.getGameMode() == GameMode.GROUP_IRON) {

@@ -206,7 +206,7 @@ public class Raids {
     }
 
     public void displayMembers() {
-        this.player.getPacketSender().sendString(58002, "@whi@Rune-Escape Raid Party: " + (this.party == null ? "0" : this.party.getPlayers().size()));
+        this.player.getPacketSender().sendString(58002, "@whi@Refer-ps Raid Party: " + (this.party == null ? "0" : this.party.getPlayers().size()));
         int id = 58017;
 
         for(int i = 0; i < 12; ++i) {

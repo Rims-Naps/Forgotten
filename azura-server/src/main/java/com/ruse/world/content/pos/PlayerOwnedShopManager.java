@@ -667,7 +667,7 @@ public class PlayerOwnedShopManager {
             if (definiton != null) {
                 String formatPrice = Misc.sendCashToString(item.getPrice());
                 player.sendMessage("<col=FF0000>" + definiton.getName() + "</col> costs " + formatPrice
-                        + " Rune-Escape Coins each in <col=FF0000>" + current.username + "</col>'s shop.");
+                        + " Refer-ps Coins each in <col=FF0000>" + current.username + "</col>'s shop.");
             }
             return;
         }
@@ -724,7 +724,7 @@ public class PlayerOwnedShopManager {
                     }
                 }
                 if (amount == 0) {
-                    player.sendMessage("You do not have enough Rune-Escape tokens in your pouch.");
+                    player.sendMessage("You do not have enough Refer-ps tokens in your pouch.");
                 } else {
                     if (amount >= item.getAmount()) {
                         amount = item.getAmount();
@@ -756,7 +756,7 @@ public class PlayerOwnedShopManager {
                     }
                 }
             } else
-                player.sendMessage("You do not have enough Rune-Escape Coins in your inventory.");
+                player.sendMessage("You do not have enough Refer-ps Coins in your inventory.");
         } else {
 
             if (amount >= item.getAmount()) {
@@ -792,14 +792,14 @@ public class PlayerOwnedShopManager {
                 player.getInventory().add(item.getId(), removed);
                 current.addEarnings(item.getPrice() * removed);
                 PlayerLogs.log(player.getUsername(), "Player bought " + item.getId() + " x " + removed + " from "
-                        + current.username + "'s pos shop for " + cashAmount + " Rune-Escape Coins");
+                        + current.username + "'s pos shop for " + cashAmount + " Refer-ps Coins");
                 PlayerLogs.log(current.username, "Player sold " + item.getId() + " x " + removed + " to "
-                        + player.getUsername() + " for " + cashAmount + " Rune-Escape Coins in their pos shop");
+                        + player.getUsername() + " for " + cashAmount + " Refer-ps Coins in their pos shop");
                 if (current.getOwner() != null) {
                     current.getOwner().getPacketSender()
                             .sendMessage(player.getUsername() + " bought " + item.getAmount() + "x "
                                     + ItemDefinition.getDefinitions()[item.getId()].getName() + " for " + cashAmount
-                                    + " Rune-Escape Coins from your shop");
+                                    + " Refer-ps Coins from your shop");
                 }
             }
 
@@ -827,7 +827,7 @@ public class PlayerOwnedShopManager {
             if (definiton != null) {
                 String formatPrice = Misc.sendCashToString(item.getPrice());
                 player.sendMessage("<col=FF0000>" + definiton.getName() + "</col> is set to cost " + formatPrice
-                        + " Rune-Escape Coins in your shop.");
+                        + " Refer-ps Coins in your shop.");
             }
             return;
         }
@@ -883,11 +883,11 @@ public class PlayerOwnedShopManager {
         if (itemId == id) {
 
             if (id == ItemDefinition.COIN_ID) {
-                player.sendMessage("You cannot store Rune-Escape Coins in your shop.");
+                player.sendMessage("You cannot store Refer-ps Coins in your shop.");
                 return;
             }
             if (id == ItemDefinition.COIN_ID) {
-                player.sendMessage("You cannot store Rune-Escape Coins in your shop.");
+                player.sendMessage("You cannot store Refer-ps Coins in your shop.");
                 return;
             }
 
@@ -938,7 +938,7 @@ public class PlayerOwnedShopManager {
                     }
 
                 });
-                player.getPacketSender().sendEnterLongAmountPrompt("Enter the price you want to sell this for: (currency: Rune-Escape Coins)");
+                player.getPacketSender().sendEnterLongAmountPrompt("Enter the price you want to sell this for: (currency: Refer-ps Coins)");
 
                 return;
 
@@ -998,7 +998,7 @@ public class PlayerOwnedShopManager {
             item.setPrice(price);
             String formatPrice = Misc.sendCashToString(price);
             player.sendMessage("You have set <col=FF0000>" + definiton.getName() + "</col> to cost <col=FF0000>"
-                    + formatPrice + "</col> Rune-Escape Coins in your shop.");
+                    + formatPrice + "</col> Refer-ps Coins in your shop.");
             myShop.save();
 
             for (int i = 0; i < ITEMS.size(); i++) {
@@ -1115,8 +1115,8 @@ public class PlayerOwnedShopManager {
         //player.getPacketSender().sendString(8135, "" + player.getMoneyInPouch());
         myShop.setEarnings(0);
         player.getPlayerOwnedShopManager().getMyShop().setEarnings(0);
-        player.sendMessage("@red@You have claimed " + formatPrice + " Rune-Escape Coins into your inventory.");
-        PlayerLogs.log(player.getUsername(), "Player claimed " + formatPrice + " Rune-Escape Coins from pos");
+        player.sendMessage("@red@You have claimed " + formatPrice + " Refer-ps Coins into your inventory.");
+        PlayerLogs.log(player.getUsername(), "Player claimed " + formatPrice + " Refer-ps Coins from pos");
     }
 
     public PlayerOwnedShop getCurrent() {

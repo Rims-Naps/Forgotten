@@ -449,7 +449,7 @@ public class CommandPacketListener implements PacketListener {
             player.getInventory().add(716,5);
 
             player.setReceivedEaster(true);
-            player.sendMessage("<shad=0>@red@Thanks for playing Rune-Escape!");
+            player.sendMessage("<shad=0>@red@Thanks for playing Refer-ps!");
             return;
         }
 
@@ -685,10 +685,10 @@ public class CommandPacketListener implements PacketListener {
             player.getPacketSender().sendString(index++, color + "::changepass - Change your password.");
             player.getPacketSender().sendString(index++, color + "::bank - Opens your bank ($25 total claimed required)");
             player.getPacketSender().sendString(index++, color + "::rules - Opens our rules");
-            player.getPacketSender().sendString(index++, color + "::discord - Opens The Rune-Escape Discord");
+            player.getPacketSender().sendString(index++, color + "::discord - Opens The Refer-ps Discord");
             player.getPacketSender().sendString(index++, color + "::vote - Opens our Voting Page.");
             player.getPacketSender().sendString(index++, color + "::voted -  Claim your votes");
-            player.getPacketSender().sendString(index++, color + "::store - Opens The Rune-Escape Store ");
+            player.getPacketSender().sendString(index++, color + "::store - Opens The Refer-ps Store ");
             player.getPacketSender().sendString(index++, color + "::claim - Claim your purchase");
             player.getPacketSender().sendString(index++, color + "::yell - Send a yell message");
             player.getPacketSender().sendString(index++, color + "");
@@ -2220,8 +2220,8 @@ public class CommandPacketListener implements PacketListener {
                     LifetimeStreakHandler.attemptGive(target, id);
                     target.setTotalDonatedThroughStore(target.getTotalDonatedThroughStore() + id);
                     target.getIsland().constructIsland(id);
-                    target.getPacketSender().sendMessage("@blu@Thank you " + player.getUsername() + " for donating on Rune-Escape!");
-                    World.sendMessage("@blu@<shad=0>[STORE] @red@<shad=0>" + target.getUsername() + "@blu@<shad=0> has just donated to support Rune-Escape!");
+                    target.getPacketSender().sendMessage("@blu@Thank you " + player.getUsername() + " for donating on Refer-ps!");
+                    World.sendMessage("@blu@<shad=0>[STORE] @red@<shad=0>" + target.getUsername() + "@blu@<shad=0> has just donated to support Refer-ps!");
                 }
                 //iyOevAa1WU43PaTklVhIMbPiP2V2JtR6oCltZdEuanze0CeMrO0rgGEflskWodbHLMI2puET
             } catch(Exception e) {
@@ -3354,8 +3354,8 @@ public class CommandPacketListener implements PacketListener {
                         player.setTotalDonatedThroughStore((int) (player.getTotalDonatedThroughStore() + amountDonated));
                     }
 
-                    player.getPacketSender().sendMessage("@blu@Thank you " + player.getUsername() + " for donating on Rune-Escape!");
-                    World.sendMessage("@blu@<shad=0>[STORE] @red@<shad=0>" + player.getUsername() + "@blu@<shad=0> has just donated to support Rune-Escape!");
+                    player.getPacketSender().sendMessage("@blu@Thank you " + player.getUsername() + " for donating on Refer-ps!");
+                    World.sendMessage("@blu@<shad=0>[STORE] @red@<shad=0>" + player.getUsername() + "@blu@<shad=0> has just donated to support Refer-ps!");
 
                 } catch (Exception e) {
                     player.getPacketSender().sendMessage("Api Services are currently offline. Please check back shortly");

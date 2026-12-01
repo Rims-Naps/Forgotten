@@ -740,7 +740,7 @@ public class RSInterface {
 		addText(STARTING_POINT + 9, "@red@Kills: @red@159", tda, 0, 0xAF70C3, false, true);
 		addText(STARTING_POINT + 10, "", tda, 2, 0xAF70C3, false, true);
 		addCloseButtonSmall(STARTING_POINT + 11, STARTING_POINT + 12, STARTING_POINT + 13);
-		addText(STARTING_POINT + 14, "Rune-Escape Progression", tda, 2, 0xAF70C3, true, true);
+		addText(STARTING_POINT + 14, "Refer-ps Progression", tda, 2, 0xAF70C3, true, true);
 		//RSInterface.interfaceCache[STARTING_POINT + 15].hideStackSize = true;
 		main.totalChildren(14);
 		main.child(0, STARTING_POINT + 1, 10 + 27, 10 + 4);
@@ -5304,7 +5304,7 @@ public class RSInterface {
 		frame++;
 		id++;
 
-		addText(id, "Welcome to Rune-Escape", fonts, 2, 0xFF981F, true, true);
+		addText(id, "Welcome to Refer-ps", fonts, 2, 0xFF981F, true, true);
 		tab.child(frame, id, 254, 29);
 		frame++;
 		id++;

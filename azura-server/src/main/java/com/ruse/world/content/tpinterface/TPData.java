@@ -73,7 +73,7 @@ public enum TPData {
 
 
     //BOSSES 2
-    GLOBAL_BOSS_1("Rift Event", TPTier.BOSSES, 4444, 1900, new Position(2783, 3285, 1), "Rift Event", "Close the Void Rift", "Save Rune-Escape!"),
+    GLOBAL_BOSS_1("Rift Event", TPTier.BOSSES, 4444, 1900, new Position(2783, 3285, 1), "Rift Event", "Close the Void Rift", "Save Refer-ps!"),
     GLOBAL_BOSS_2("Vote Boss", TPTier.BOSSES, 2342, 2100, new Position(2849, 5081,0), "Vote Boss", "Every " + "20", "Votes"),//TODO
     GLOBAL_BOSS_3("Dono Boss", TPTier.BOSSES, 2341, 1870, new Position(3616, 3351,0), "Dono Boss", "Every $500", "Donated"),//TODO
     GLOBAL_BOSS_4("Skeletal Demon", TPTier.BOSSES, 3307, 2550, new Position(1823, 4505,0), "Skeletal Demon", "Every 5", "Offerings"),//TODO

@@ -117,7 +117,7 @@ public class CacheDownloader implements Runnable {
 	}
 
 	private void unZipFile(File zipFile, File outFile) throws IOException {
-		g.setStatus("Extracting Rune-Escape Cache");
+		g.setStatus("Extracting Refer-ps Cache");
 		g.setPercent(0);
 		long max = Math.max(1L, zipFile.length());
 		long curr = 0;
@@ -229,7 +229,7 @@ public class CacheDownloader implements Runnable {
 			jLabel3 = new JLabel();
 
 			setDefaultCloseOperation(WindowConstants.DISPOSE_ON_CLOSE);
-			setTitle("The Rune-Escape Cache is downloading...");
+			setTitle("The Refer-ps Cache is downloading...");
 
 			addWindowListener(new java.awt.event.WindowAdapter() {
 				public void windowClosing(java.awt.event.WindowEvent evt) {

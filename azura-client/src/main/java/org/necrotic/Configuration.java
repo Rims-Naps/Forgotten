@@ -24,7 +24,7 @@ public class Configuration {
 	public static final boolean DUMP_INVENTORY_IMAGES = false;
 	public static final boolean DROPBOX_MODE = false;
 
-	public final static String CLIENT_NAME = Configuration.BETA ? "Rune-EscapeBeta" : "Rune-Escape | Season 1: The Redemption";
+	public final static String CLIENT_NAME = "Refer-ps";
 	public final static String CACHE_DIRECTORY_NAME = Configuration.BETA ? "Rune-EscapeBeta" : ".Rune-EscapeRelease";
 	public static final String SETTINGS_DIRECTORY_NAME = Configuration.BETA ? "Rune-EscapeBeta_settings" : "Rune-EscapeClientRelease";
 	public static final String CACHE_URL = firstNonBlank(

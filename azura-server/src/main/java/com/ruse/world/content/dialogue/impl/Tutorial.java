@@ -33,7 +33,7 @@ public class Tutorial {
                     @Override
                     public String[] dialogue() {
                         return new String[]{
-                                "Welcome to Rune-Escape!",
+                                "Welcome to Refer-ps!",
                                 "Before you start your adventure here,",
                                 "Let me explain a little about our amazing server!",
                                 ""};
@@ -67,7 +67,7 @@ public class Tutorial {
                     public String[] dialogue() {
                         return new String[]{
                                 "You can access all the unique content",
-                                "Rune-Escape has to offer by using the ",
+                                "Refer-ps has to offer by using the ",
                                 "magic book teleports, or by accessing our",
                                 "teleport interface."};
                     }

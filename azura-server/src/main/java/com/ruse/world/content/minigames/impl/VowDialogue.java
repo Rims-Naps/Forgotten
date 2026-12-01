@@ -44,7 +44,7 @@ public class VowDialogue extends Dialogue {
 
     @Override
     public String[] dialogue() {
-        return new String[] { "Upgrading all three of the magical gloves will give me","the most powerfull glove in Rune-Escape at a chance of 20%." };
+        return new String[] { "Upgrading all three of the magical gloves will give me","the most powerfull glove in Refer-ps at a chance of 20%." };
     }
 
     @Override

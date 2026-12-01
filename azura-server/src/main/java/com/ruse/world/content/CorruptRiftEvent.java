@@ -43,13 +43,13 @@ public class CorruptRiftEvent {
             /** spawn portal and initial Boss Npc **/
 
             if (spawnedCount == 0) {
-                String message = "A Corrupt Rift has been opened near Rune-Escape Castle! ::crift";
+                String message = "A Corrupt Rift has been opened near Refer-ps Castle! ::crift";
                 NPC portal = new NPC(4420, PORTAL_SPOT);
                 eventstarted = true;
                 World.register(portal);
-                World.sendMessage("@red@<shad=0> A Corrupt Rift has been opened near Rune-Escape Castle! ::crift");
-                World.sendMessage("NewAlert##ALERT##" + "A Corrupt Rift has been opened near Rune-Escape Castle!");
-                DiscordManager.sendMessage("A Corrupt Rift has been opened near Rune-Escape Castle! ::crift <@&1475675670196654080>", Channels.ACTIVE_EVENTS);
+                World.sendMessage("@red@<shad=0> A Corrupt Rift has been opened near Refer-ps Castle! ::crift");
+                World.sendMessage("NewAlert##ALERT##" + "A Corrupt Rift has been opened near Refer-ps Castle!");
+                DiscordManager.sendMessage("A Corrupt Rift has been opened near Refer-ps Castle! ::crift <@&1475675670196654080>", Channels.ACTIVE_EVENTS);
 
                 portal.performGraphic(new Graphic(190));
                 portal.setPositionToFace(new Position(3041, 2976));

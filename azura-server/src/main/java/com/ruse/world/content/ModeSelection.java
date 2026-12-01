@@ -200,7 +200,7 @@ public class ModeSelection {
         p.setPlayerLocked(false);
         p.getAppearance().setCanChangeAppearance(true);
         p.setNewPlayer(false);
-        World.sendMessage("@bla@<shad=9B0CFF>[Welcome]@bla@<shad=9B0CFF> " + p.getUsername() + "@bla@<shad=9B0CFF> logged into Rune-Escape for the first time!");
+        World.sendMessage("@bla@<shad=9B0CFF>[Welcome]@bla@<shad=9B0CFF> " + p.getUsername() + "@bla@<shad=9B0CFF> logged into Refer-ps for the first time!");
         p.getPacketSender().sendRights();
         p.setPrayerbook(Prayerbook.CURSES);
         p.getPacketSender().sendTabInterface(GameSettings.PRAYER_TAB, p.getPrayerbook().CURSES.getInterfaceId());

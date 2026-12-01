@@ -112,7 +112,7 @@ public class DropsInterface {
 	}
 
 	public static void resetRight(Player player) {
-		player.getPacketSender().sendString(HEADER, "Rune-Escape Loot Viewer");
+		player.getPacketSender().sendString(HEADER, "Refer-ps Loot Viewer");
 		player.getPacketSender().sendString(SEARCHED_STRING, "Search Item");
 		player.getPacketSender().sendString(STRING_AMOUNT, "");
 		player.getPacketSender().sendString(STRING_CHANCE, "");

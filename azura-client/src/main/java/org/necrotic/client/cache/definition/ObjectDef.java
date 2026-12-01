@@ -732,7 +732,7 @@ public final class ObjectDef {
 
 		}
 		if (definition.type == 3045) {
-			definition.name = "<col=6C1894>Bank Of Rune-Escape";
+			definition.name = "<col=6C1894>Bank Of Refer-ps";
 
 		}
 		if (definition.type == 19435) {
@@ -1061,7 +1061,7 @@ public final class ObjectDef {
 			definition.length = 1;
 			definition.width = 1;
 			definition.modelIds = new int[]{100201};
-			definition.name = "Halls of Rune-Escape Chest";
+			definition.name = "Halls of Refer-ps Chest";
 			definition.actions = new String[]{"Open", null, null, null, null};
 		}
 		if (definition.type == 41207) {
@@ -1121,7 +1121,7 @@ public final class ObjectDef {
 			}
 		}
 		if (definition.type == 2213) {
-			definition.name = "<col=AF70C3>Rune-Escape Bank";
+			definition.name = "<col=AF70C3>Refer-ps Bank";
 			definition.modelIds = new int[]{132204};
 			definition.animation = 3030;
 		}
@@ -1132,7 +1132,7 @@ public final class ObjectDef {
 
 		}
 		if (definition.type == 6283) {
-			definition.name = "Rune-Escape Pillar";
+			definition.name = "Refer-ps Pillar";
 		}
 		if (definition.type == 59732) {
 			definition.name = "<col=AF70C3>Bank booth";
@@ -1233,7 +1233,7 @@ public final class ObjectDef {
 			definition.modelIds = new int[]{132199};
 			definition.animation = 3174;
 			definition.castsShadow = false;
-			definition.description = "Used to Travel around Rune-Escape".getBytes();
+			definition.description = "Used to Travel around Refer-ps".getBytes();
 			//definition.modelIds = new int[]{62525}; cool crystal model
 
 		}
@@ -2006,7 +2006,7 @@ public final class ObjectDef {
 			definition.modelSizeX = 150;
 			definition.modelSizeY = 150;
 			definition.modelSizeH = 150;
-			definition.description = "Opens every Key in Rune-Escape".getBytes();
+			definition.description = "Opens every Key in Refer-ps".getBytes();
 
 		}
 		if (definition.type == 1145) {
@@ -3532,7 +3532,7 @@ public final class ObjectDef {
 			case 42910://MAIN
 				definition.actions = new String[]{"Travel", null, null, null, null};
 				definition.modelIds = new int[]{46548};
-				definition.name = "Rune-Escape Boat";
+				definition.name = "Refer-ps Boat";
 				definition.nonFlatShading = false;
 				definition.castsShadow = false;
 				definition.brightness = -60;
@@ -3540,7 +3540,7 @@ public final class ObjectDef {
 			case 42911://BACK
 				definition.actions = new String[]{null, null, null, null, null};
 				definition.modelIds = new int[]{46542};
-				definition.name = "Rune-Escape Boat";
+				definition.name = "Refer-ps Boat";
 				definition.nonFlatShading = false;
 				definition.castsShadow = false;
 				definition.brightness = -60;
@@ -3548,7 +3548,7 @@ public final class ObjectDef {
 			case 42912://FRONT
 				definition.actions = new String[]{null, null, null, null, null};
 				definition.modelIds = new int[]{46551};
-				definition.name = "Rune-Escape Boat";
+				definition.name = "Refer-ps Boat";
 				definition.nonFlatShading = false;
 				definition.castsShadow = false;
 				definition.brightness = -60;

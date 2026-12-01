@@ -184,7 +184,7 @@ public class BonesOnAltar {
 			@Override
 			public void stop() {
 				setEventRunning(false);
-				player.getPacketSender().sendMessage("You have pleased the gods of Rune-Escape with your "
+				player.getPacketSender().sendMessage("You have pleased the gods of Refer-ps with your "
 						+ (amountSacrificed == 1 ? "sacrifice" : "sacrifices") + ".");
 			}
 		});

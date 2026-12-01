@@ -751,7 +751,7 @@ public class ButtonClickPacketListener implements PacketListener {
                 break;
             case 111212:
                 player.getPacketSender().sendString(1, GameSettings.WikiUrl);
-                player.getPacketSender().sendMessage("<col=3E0957><shad=6C1894>Opening The Rune-Escape Wiki...");
+                player.getPacketSender().sendMessage("<col=3E0957><shad=6C1894>Opening The Refer-ps Wiki...");
                 break;
             case 111213:
                 player.getPacketSender().sendString(1, GameSettings.VoteUrl);

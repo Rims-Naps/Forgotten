@@ -1453,7 +1453,7 @@ public class NPCOptionPacketListener implements PacketListener {
                                     player.getInventory().delete(17586, 999999);
                                     player.getInventory().delete(17490, 999999);
                                     TeleportHandler.teleportPlayer(player, new Position(3168 +- Misc.random(1,2), 3544 +- Misc.random(1,2)), TeleportType.ANCIENT);
-                                    player.msgRed("You travel to the Rune-Escape Mainland.");
+                                    player.msgRed("You travel to the Refer-ps Mainland.");
                                     player.msgRed("Speak to Wizard Drendor to Claim your Tutorial Items");
                                     player.getPacketSender().sendWalkableInterface(32750, false);
                                     player.getPacketSender().sendChatboxInterfaceRemoval();

@@ -214,7 +214,7 @@ public class GamblingInterface {
         if (player2 == null || player == null)
             return;
         if (itemId != 19048) {
-            player.sendMessage("You can only gamble Rune-Escape shards!");
+            player.sendMessage("You can only gamble Refer-ps shards!");
             return;
         }
 
